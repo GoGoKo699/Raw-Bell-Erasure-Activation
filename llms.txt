@@ -1,0 +1,15 @@
+# Raw Bell Erasure Activation
+
+> Exact CHSH threshold for two raw Bell pairs with independent one-sided flagged erasure and a scalable rank-one measurement frontier.
+
+- [Overview](README.md): Main values, assumptions and entrypoints.
+- [Science reading order](science/README.md): Connected scientific account.
+- [Model](science/model.md): Raw iid Bell source, private flags, all-trial CHSH and Bob’s trace-norm optimization.
+- [Two-copy proof](science/two-copy-optimum.md): Exact optimum over all binary POVMs and a two-qubit construction.
+- [Rank-one frontier](science/rank-one-frontier.md): Closed-form value for any copy number and the half-survival shareability floor.
+- [Higher rank](science/higher-rank.md): A rank-dependent converse, a product-basis paired-block theorem and exploratory unrestricted optimization.
+- [Trial cost](science/statistical-evidence.md): Near-threshold gap and fixed-confidence evidence.
+- [Attribution](references/RELATED_WORK.md): Encoded, common-loss and bidirectional comparisons.
+- [Learning guide](learning/README.md): Scarani bridge and 30 reader-independent milestones.
+- [Verification](verification/README.md): Reproduction and validation boundaries.
+
