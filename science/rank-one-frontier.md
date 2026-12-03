@@ -16,7 +16,7 @@ Write $`D=2^n`$, $`A_0=I-2|u\rangle\langle u|`$ and $`A_1=I-2|v\rangle\langle v|
 For any mask with at least one erased slot, let $`\ell\ge1`$ count those slots and write $`\rho_u,\rho_v`$ for the corresponding reduced states. The reduced sum is positive:
 
 ```math
-\operatorname{Tr}_{J^c}(A_0+A_1)=2^{\ell+1}I-2(\rho_u+\rho_v)\succeq0.
+\mathrm{Tr}_{J^c}(A_0+A_1)=2^{\ell+1}I-2(\rho_u+\rho_v)\succeq0.
 ```
 
 Its trace norm is therefore its trace, $`2D-4`$. The reduced difference has trace norm at most $`4s`$ by trace-norm contraction under partial trace, and has norm zero when all slots are erased. These bounds give

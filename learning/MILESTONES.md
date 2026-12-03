@@ -151,7 +151,7 @@ The **10 background and preliminary milestones** assemble the Bell experiment fr
 
 **Central question.** How is Bob's best choice obtained directly from a reduced Alice matrix?
 
-**Understanding target.** Diagonalize a Hermitian matrix $`H`$ and maximize $`\operatorname{Tr}(HB)`$ over Hermitian contractions. The spectral sign attains $`\|H\|_1`$. Apply the result separately to the reduced $`A_0+A_1`$ and $`A_0-A_1`$.
+**Understanding target.** Diagonalize a Hermitian matrix $`H`$ and maximize $`\mathrm{Tr}(HB)`$ over Hermitian contractions. The spectral sign attains $`\|H\|_1`$. Apply the result separately to the reduced $`A_0+A_1`$ and $`A_0-A_1`$.
 
 **Prerequisites.** [M04](#m04-the-maximally-entangled-trace-identity), [M05](#m05-partial-trace-over-a-lost-partner), [M11](#m11-independent-optimization-for-bob).
 

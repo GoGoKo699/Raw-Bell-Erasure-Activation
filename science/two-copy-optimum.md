@@ -46,9 +46,9 @@ Apply Jordan's lemma to the two reflections. On a two-dimensional joint block, $
 For either traceless operator $`M=M_\pm`$, both reduced two-by-two matrices are traceless. Their Hermitian signs can be chosen as Pauli axes $`P,Q`$. In the following variational identity the maximum runs over such axes:
 
 ```math
-\left\|\operatorname{Tr}_2M\right\|_1+
-\left\|\operatorname{Tr}_1M\right\|_1
-=\max_{P,Q}\operatorname{Tr}\bigl[M(P\otimes I+I\otimes Q)\bigr]
+\left\|\mathrm{Tr}_2M\right\|_1+
+\left\|\mathrm{Tr}_1M\right\|_1
+=\max_{P,Q}\mathrm{Tr}\bigl[M(P\otimes I+I\otimes Q)\bigr]
 \le 4\|M\|_\infty .
 ```
 
@@ -63,7 +63,7 @@ Order the blocks by $`u_1\ge u_2`$, which gives $`v_1\le v_2`$. Each circle $`u_
 
 ### One rank-one and one rank-two projector
 
-Take $`A_0`$ to have a rank-one negative eigenspace and $`A_1`$ to be traceless. There can be at most one noncommuting Jordan block, since each such block contains a negative eigenvector of $`A_0`$. The full-survival CHSH value is at most $`1+\sqrt2`$ because two commuting one-dimensional blocks contribute at most one in total, and the two-dimensional block contributes at most $`\sqrt2`$ after division by dimension. If all blocks commute, the full-survival value is at most two. The empty branch gives one, from the traces $`\operatorname{Tr} A_0=2`$ and $`\operatorname{Tr}A_1=0`$.
+Take $`A_0`$ to have a rank-one negative eigenspace and $`A_1`$ to be traceless. There can be at most one noncommuting Jordan block, since each such block contains a negative eigenvector of $`A_0`$. The full-survival CHSH value is at most $`1+\sqrt2`$ because two commuting one-dimensional blocks contribute at most one in total, and the two-dimensional block contributes at most $`\sqrt2`$ after division by dimension. If all blocks commute, the full-survival value is at most two. The empty branch gives one, from the traces $`\mathrm{Tr} A_0=2`$ and $`\mathrm{Tr}A_1=0`$.
 
 For a singleton mask retaining slot $`j`$, write the normalized partial traces as $`I/2+x_j\cdot\sigma`$ for $`A_0`$ and $`y_j\cdot\sigma`$ for $`A_1`$. The first satisfies $`|x_j|\le1/2`$ by the Bloch bound on the reduced pure-state projector. For the second, the local trace-norm inequality above applied to $`M=A_1`$ gives $`|y_1|+|y_2|\le1`$.
 

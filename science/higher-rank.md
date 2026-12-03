@@ -30,7 +30,7 @@ The restriction on the block axes matters. A general Jordan pair can have nonzer
 A different bound on Alice reflections allows arbitrary Jordan bases and arbitrary block axes. Relabel the outcomes of each setting to take the smaller negative rank, and interchange settings as needed to write $`A_x=I-2P_x`$ with $`r_0\le r_1\le D/2`$. Suppose $`r_0>0`$, and define
 
 ```math
-\pi=\Pr\{2^L<r_0+r_1\},\qquad L\sim\operatorname{Binomial}(n,q).
+\pi=\Pr\{2^L<r_0+r_1\},\qquad L\sim\mathrm{Binomial}(n,q).
 ```
 
 Then
@@ -44,12 +44,12 @@ S(A_0,A_1;\eta)
 To see this, decompose the two projector ranges by principal angles. There are $`r_0`$ paired two-dimensional blocks with eigenvalues $`\pm2c_i`$ for $`M_+=A_0+A_1`$ and $`\pm2s_i`$ for $`M_-=A_0-A_1`$, where $`c_i^2+s_i^2=1`$. A common negative eigenvector can be paired with a common positive one, corresponding to $`c_i=1`$. The remaining $`r_1-r_0`$ singletons carry joint signs $`(+,-)`$, and all other singletons carry $`(+,+)`$. Consequently
 
 ```math
-\|M_+\|_1=\operatorname{Tr}M_++4\sum_i c_i,
+\|M_+\|_1=\mathrm{Tr}M_++4\sum_i c_i,
 \qquad
 \|M_-\|_1=2(r_1-r_0)+4\sum_i s_i.
 ```
 
-For a mask erasing $`L`$ slots, the positive matrix $`\operatorname{Tr}_{J^c}(P_0+P_1)`$ has trace $`r_0+r_1`$. If $`2^L\ge r_0+r_1`$, the reduced $`M_+`$ is positive and its trace norm equals its trace. For smaller erasures trace-norm contraction bounds the excess over the trace by $`4\sum_i c_i`$. The same contraction bounds the reduced $`M_-`$ on every nonempty mask. On the empty mask it is a scalar of magnitude $`2(r_1-r_0)`$. Inserting these bounds in the mask formula leaves the baseline $`2-4r_0/D`$ and a contribution $`4[\pi c_i+(1-q^n)s_i]/D`$ per pair. Cauchy–Schwarz gives the displayed bound. If $`r_0=0`$, a deterministic setting gives $`S\le2`$ directly. For $`r_0=r_1=1`$ the cutoff probability is $`\pi=\eta^n`$, recovering the rank-one upper bound.
+For a mask erasing $`L`$ slots, the positive matrix $`\mathrm{Tr}_{J^c}(P_0+P_1)`$ has trace $`r_0+r_1`$. If $`2^L\ge r_0+r_1`$, the reduced $`M_+`$ is positive and its trace norm equals its trace. For smaller erasures trace-norm contraction bounds the excess over the trace by $`4\sum_i c_i`$. The same contraction bounds the reduced $`M_-`$ on every nonempty mask. On the empty mask it is a scalar of magnitude $`2(r_1-r_0)`$. Inserting these bounds in the mask formula leaves the baseline $`2-4r_0/D`$ and a contribution $`4[\pi c_i+(1-q^n)s_i]/D`$ per pair. Cauchy–Schwarz gives the displayed bound. If $`r_0=0`$, a deterministic setting gives $`S\le2`$ directly. For $`r_0=r_1=1`$ the cutoff probability is $`\pi=\eta^n`$, recovering the rank-one upper bound.
 
 In particular, if $`\log_2(r_0+r_1)=o(n)`$ and $`\eta`$ is fixed in $`(0,1)`$, the binomial tail has $`\pi=\eta^{n+o(n)}`$. For any fixed $`\eta<(\sqrt5-1)/2`$, the ratio $`\pi^2/q^n`$ then vanishes. Eventually $`\pi^2+(1-q^n)^2<1`$, which precludes violation at these ranks. More quantitatively, if $`r_0+r_1\le2^{\alpha n+o(n)}`$ with $`0\le\alpha<q`$, the binomial lower-tail exponent implies no violation at sufficiently large $`n`$ whenever
 

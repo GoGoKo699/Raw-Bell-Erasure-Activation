@@ -17,4 +17,3 @@ Zhang, Araiza Bravo, Lorenz and Chitambar, [*Channel Activation of CHSH Nonlocal
 ## Mathematical and educational tools
 
 The binary CHSH expression and its local bound are from Clauser, Horne, Shimony and Holt, [*Proposed Experiment to Test Local Hidden-Variable Theories*](https://doi.org/10.1103/PhysRevLett.23.880). The two-projector block decomposition is the standard Jordan reduction for two binary projective measurements. Scarani's [*Bell Nonlocality*](https://doi.org/10.1093/oso/9780198788416.001.0001) is the [educational anchor](../learning/ANCHOR.md) for binary behaviors, the local and quantum bounds, and detection postselection. The proofs use the maximally entangled trace identity and the variational characterization of the trace norm to optimize Bob separately for each erasure mask.
-

@@ -3,7 +3,7 @@
 A source supplies $`n`$ independent qubit Bell pairs, each prepared as $`|\Phi^+\rangle=(|00\rangle+|11\rangle)/\sqrt 2`$. Alice keeps her halves. Each of Bob's halves passes independently through a flagged erasure channel of survival probability $`\eta`$.
 
 ```math
-\mathcal E_\eta(\rho)=\eta\rho\oplus(1-\eta)\operatorname{Tr}(\rho)|e\rangle\langle e|.
+\mathcal E_\eta(\rho)=\eta\rho\oplus(1-\eta)\mathrm{Tr}(\rho)|e\rangle\langle e|.
 ```
 
 The orthogonal erasure state marks the original slot, so Bob learns the subset $`J`$ of surviving slots. He can choose his measurement as a function of $`J`$ and his setting. Alice gets only her setting and her $`n`$ qubits. The resource is the fixed tensor product of unencoded pairs. Each setting gives one binary outcome on every trial, including trials where Bob receives only erasure symbols. The parties do not communicate or condition the reported statistics on successful measurements or loss patterns.
@@ -16,8 +16,8 @@ Let $`D=2^n`$, let $`J^c`$ be the erased slots, and put $`M_\pm=A_0\pm A_1`$. Co
 
 ```math
 \left\langle M\otimes B\right\rangle_J
-=\frac{1}{D}\operatorname{Tr}\!\left[
-\left(\operatorname{Tr}_{J^c}M\right)^{\mathsf T}B
+=\frac{1}{D}\mathrm{Tr}\!\left[
+\left(\mathrm{Tr}_{J^c}M\right)^{\mathsf T}B
 \right].
 ```
 
@@ -26,8 +26,8 @@ The transpose uses the computational basis. For each Bob setting the optimal obs
 ```math
 S(A_0,A_1;\eta)=\sum_{J\subseteq[n]}
 \eta^{|J|}(1-\eta)^{n-|J|}
-\frac{\left\|\operatorname{Tr}_{J^c}M_+\right\|_1+
-\left\|\operatorname{Tr}_{J^c}M_-\right\|_1}{D}.
+\frac{\left\|\mathrm{Tr}_{J^c}M_+\right\|_1+
+\left\|\mathrm{Tr}_{J^c}M_-\right\|_1}{D}.
 ```
 
 Here $`\|\cdot\|_1`$ is the trace norm. With $`J=\varnothing`$ the reduced matrices are scalars, and Bob's measurement is a fixed output for each setting.

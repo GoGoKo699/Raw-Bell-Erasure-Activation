@@ -12,4 +12,3 @@
 - [Attribution](references/RELATED_WORK.md): Encoded, common-loss and bidirectional comparisons.
 - [Learning guide](learning/README.md): Scarani bridge and 30 reader-independent milestones.
 - [Verification](verification/README.md): Reproduction and validation boundaries.
-

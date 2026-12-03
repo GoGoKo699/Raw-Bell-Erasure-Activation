@@ -9,4 +9,3 @@ The experiment starts with independently prepared, maximally entangled qubit pai
 5. [Statistical evidence](statistical-evidence.md) relates an all-trial CHSH gap to trial cost and quantifies the approach to the rank-one threshold.
 
 The [related-work comparison](../references/RELATED_WORK.md) separates fixed raw input, source encoding and different Bell scenarios. The [finite verifier](../verification/README.md) checks the matrix calculations.
-

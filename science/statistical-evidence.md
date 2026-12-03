@@ -32,4 +32,3 @@ Write $`\beta=2/\tau+1/(1-\tau)`$, so that $`\log r=\beta(\eta-\tau)+O((\eta-\ta
 All logarithms in this limit are natural. Consequently the number of iid scored trials optimized over copy numbers has twice this positive exponential rate for its logarithm. This is the cost of detecting violation using rank-one measurements and the win statistic. It excludes any claim about the sample efficiency of a different measurement class or a test retaining additional data.
 
 [Scientific account](README.md) · [Related work](../references/RELATED_WORK.md)
-
