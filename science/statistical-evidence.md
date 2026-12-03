@@ -18,7 +18,7 @@ Put $`\tau=(\sqrt5-1)/2`$, $`q=1-\eta`$, and $`r=\eta^2/q`$. Let $`\Delta_*(\eta
      {1+\sqrt{\eta^{2n}+(1-q^n)^2}}.
 ```
 
-As $`\eta\downarrow\tau`$ from above, the number of copies of any violating strategy diverges. For each fixed $`n`$, at $`\tau`$ the bracket is $`-q^n+q^{2n}<0`$, so bounded copy numbers have a strictly negative gap in a neighborhood. The violation condition forces $`n\log r>\log(2-q^n)`$. In the same limit every violating $`n`$ thus obeys $`n\log r\ge\log 2-o(1)`$, uniformly over the violating copy numbers.
+As $`\eta\downarrow\tau`$ from above, the number of copies of any violating strategy diverges. For each fixed $`n`$, at $`\tau`$ the bracket is $`-q^n+q^{2n}\lt 0`$, so bounded copy numbers have a strictly negative gap in a neighborhood. The violation condition forces $`n\log r>\log(2-q^n)`$. In the same limit every violating $`n`$ thus obeys $`n\log r\ge\log 2-o(1)`$, uniformly over the violating copy numbers.
 
 Write $`\beta=2/\tau+1/(1-\tau)`$, so that $`\log r=\beta(\eta-\tau)+O((\eta-\tau)^2)`$. The gap is bounded above by $`4(\eta^2/2)^n`$. For a lower bound, choose any fixed $`\kappa>0`$ and use $`n=\lceil\log(2+\kappa)/\log r\rceil`$. Then $`2q^n\le2\eta^{2n}/(2+\kappa)`$, so the numerator is bounded below by a positive constant depending on $`\kappa`$ times $`(\eta^2/2)^n`$. The denominator is bounded uniformly above. Taking the limit and then letting $`\kappa\downarrow0`$ yields
 

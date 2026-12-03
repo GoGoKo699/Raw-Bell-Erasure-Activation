@@ -43,7 +43,7 @@ The class violates CHSH exactly if
 
 ```math
 \left(\frac{\eta^2}{1-\eta}\right)^n>2-(1-\eta)^n
-\qquad (0<\eta<1).
+\qquad (0\lt \eta\lt 1).
 ```
 
 The finite-block threshold is above $`\eta_G=(\sqrt5-1)/2`$ for every $`n`$ and converges to $`\eta_G`$ as $`n`$ increases. Indeed, the left side stays at most one for $`\eta\le\eta_G`$. For any $`\eta>\eta_G`$ it grows exponentially, while the right side stays below two. Each finite threshold is unique because both coordinates of $`(\eta^n,1-(1-\eta)^n)`$ are increasing on the unit interval.
@@ -57,7 +57,7 @@ The finite-block threshold is above $`\eta_G=(\sqrt5-1)/2`$ for every $`n`$ and 
 | 8 | 0.632795893890 |
 | 16 | 0.6254260542 |
 
-The threshold is an existence statement. At fixed $`\eta_G<\eta<1`$ the violation tends to zero as the block grows. In fact
+The threshold is an existence statement. At fixed $`\eta_G\lt \eta\lt 1`$ the violation tends to zero as the block grows. In fact
 
 ```math
 S_n^{(1)}(\eta)-2\ \sim\ 2\left(\frac{\eta^2}{2}\right)^n.
